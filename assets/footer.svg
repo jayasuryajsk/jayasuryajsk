@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="64" viewBox="0 0 840 64">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;}
+.cur{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.scan{animation:sc 4s linear infinite}@keyframes sc{0%{transform:translateX(-120px)}100%{transform:translateX(860px)}}
+</style>
+<rect x="0.5" y="0.5" width="839" height="63" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect class="scan" x="0" y="1" width="120" height="62" fill="#3fb950" opacity=".06"/>
+<text x="22" y="38" fill="#8b949e" font-size="13" xml:space="preserve">x.shape → <tspan fill="#3fb950">torch.Size([1, 2048, 4096])</tspan>  ·  dtype=<tspan fill="#bc8cff">bf16</tspan>  ·  device=<tspan fill="#d29922">cuda:0</tspan>  ·  grad=<tspan fill="#58a6ff">True</tspan><tspan class="cur" fill="#3fb950"> █</tspan></text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="228" viewBox="0 0 840 228">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;}
+.bar{transform-box:fill-box;transform-origin:left center}
+@keyframes f0{0%,33%{opacity:1}33.4%,100%{opacity:0}}
+@keyframes f1{0%,33.3%{opacity:0}33.4%,66.6%{opacity:1}66.7%,100%{opacity:0}}
+@keyframes f2{0%,66.6%{opacity:0}66.7%,100%{opacity:1}}
+@keyframes u0{0%,33%{transform:scaleX(0.99)}33.4%,66.6%{transform:scaleX(0.99)}66.7%,100%{transform:scaleX(0.86)}}
+@keyframes u1{0%,33%{transform:scaleX(0.95)}33.4%,66.6%{transform:scaleX(0.86)}66.7%,100%{transform:scaleX(0.95)}}
+@keyframes u2{0%,33%{transform:scaleX(0.94)}33.4%,66.6%{transform:scaleX(0.90)}66.7%,100%{transform:scaleX(1.00)}}
+@keyframes u3{0%,33%{transform:scaleX(0.89)}33.4%,66.6%{transform:scaleX(0.89)}66.7%,100%{transform:scaleX(0.86)}}
+</style>
+<rect x="0.5" y="0.5" width="839" height="227" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="22" y="30" fill="#8b949e" font-size="13" xml:space="preserve">+-----------------------------------------------------------------------------------+</text>
+<text x="22" y="49" fill="#8b949e" font-size="13" xml:space="preserve"> NVIDIA-SMI 580.xx      Driver 580.xx      CUDA 13.0</text>
+<text x="22" y="68" fill="#c9d1d9" font-size="13" xml:space="preserve"> GPU  Name         Temp   Power      Memory-Usage          GPU-Util</text>
+<text x="22" y="87" fill="#8b949e" font-size="13" xml:space="preserve">+-----------------------------------------------------------------------------------+</text>
+<text x="22" y="106" fill="#c9d1d9" font-size="13" xml:space="preserve">  0  H100 80GB</text>
+<text x="22" y="106" fill="#c9d1d9" font-size="13" xml:space="preserve" style="animation:f0 6s steps(1) infinite;opacity:1">                 <tspan fill="#f85149">68C</tspan>   <tspan fill="#d29922">638W</tspan>    <tspan fill="#58a6ff">69GiB / 80GiB</tspan>       99%</text>
+<text x="22" y="106" fill="#c9d1d9" font-size="13" xml:space="preserve" style="animation:f1 6s steps(1) infinite;opacity:0">                 <tspan fill="#f85149">77C</tspan>   <tspan fill="#d29922">624W</tspan>    <tspan fill="#58a6ff">69GiB / 80GiB</tspan>       99%</text>
+<text x="22" y="106" fill="#c9d1d9" font-size="13" xml:space="preserve" style="animation:f2 6s steps(1) infinite;opacity:0">                 <tspan fill="#f85149">78C</tspan>   <tspan fill="#d29922">614W</tspan>    <tspan fill="#58a6ff">73GiB / 80GiB</tspan>       86%</text>
+<rect x="640" y="95" width="170" height="12" rx="2" fill="#161b22"/>
+<rect class="bar" x="640" y="95" width="170" height="12" rx="2" fill="#3fb950" style="transform:scaleX(0.99);animation:u0 6s ease-in-out infinite"/>
+<text x="22" y="125" fill="#c9d1d9" font-size="13" xml:space="preserve">  1  H100 80GB</text>
+<text x="22" y="125" fill="#c9d1d9" font-size="13" xml:space="preserve" style="animation:f0 6s steps(1) infinite;opacity:1">                 <tspan fill="#f85149">76C</tspan>   <tspan fill="#d29922">690W</tspan>    <tspan fill="#58a6ff">78GiB / 80GiB</tspan>       95%</text>
+<text x="22" y="125" fill="#c9d1d9" font-size="13" xml:space="preserve" style="animation:f1 6s steps(1) infinite;opacity:0">                 <tspan fill="#f85149">72C</tspan>   <tspan fill="#d29922">655W</tspan>    <tspan fill="#58a6ff">70GiB / 80GiB</tspan>       86%</text>
+<text x="22" y="125" fill="#c9d1d9" font-size="13" xml:space="preserve" style="animation:f2 6s steps(1) infinite;opacity:0">                 <tspan fill="#f85149">78C</tspan>   <tspan fill="#d29922">673W</tspan>    <tspan fill="#58a6ff">74GiB / 80GiB</tspan>       95%</text>
+<rect x="640" y="114" width="170" height="12" rx="2" fill="#161b22"/>
+<rect class="bar" x="640" y="114" width="170" height="12" rx="2" fill="#3fb950" style="transform:scaleX(0.95);animation:u1 6s ease-in-out infinite"/>
+<text x="22" y="144" fill="#c9d1d9" font-size="13" xml:space="preserve">  2  H100 80GB</text>
+<text x="22" y="144" fill="#c9d1d9" font-size="13" xml:space="preserve" style="animation:f0 6s steps(1) infinite;opacity:1">                 <tspan fill="#f85149">73C</tspan>   <tspan fill="#d29922">668W</tspan>    <tspan fill="#58a6ff">68GiB / 80GiB</tspan>       94%</text>
+<text x="22" y="144" fill="#c9d1d9" font-size="13" xml:space="preserve" style="animation:f1 6s steps(1) infinite;opacity:0">                 <tspan fill="#f85149">71C</tspan>   <tspan fill="#d29922">602W</tspan>    <tspan fill="#58a6ff">68GiB / 80GiB</tspan>       90%</text>
+<text x="22" y="144" fill="#c9d1d9" font-size="13" xml:space="preserve" style="animation:f2 6s steps(1) infinite;opacity:0">                 <tspan fill="#f85149">72C</tspan>   <tspan fill="#d29922">605W</tspan>    <tspan fill="#58a6ff">73GiB / 80GiB</tspan>      100%</text>
+<rect x="640" y="133" width="170" height="12" rx="2" fill="#161b22"/>
+<rect class="bar" x="640" y="133" width="170" height="12" rx="2" fill="#3fb950" style="transform:scaleX(0.94);animation:u2 6s ease-in-out infinite"/>
+<text x="22" y="163" fill="#c9d1d9" font-size="13" xml:space="preserve">  3  H100 80GB</text>
+<text x="22" y="163" fill="#c9d1d9" font-size="13" xml:space="preserve" style="animation:f0 6s steps(1) infinite;opacity:1">                 <tspan fill="#f85149">68C</tspan>   <tspan fill="#d29922">652W</tspan>    <tspan fill="#58a6ff">70GiB / 80GiB</tspan>       89%</text>
+<text x="22" y="163" fill="#c9d1d9" font-size="13" xml:space="preserve" style="animation:f1 6s steps(1) infinite;opacity:0">                 <tspan fill="#f85149">74C</tspan>   <tspan fill="#d29922">606W</tspan>    <tspan fill="#58a6ff">73GiB / 80GiB</tspan>       89%</text>
+<text x="22" y="163" fill="#c9d1d9" font-size="13" xml:space="preserve" style="animation:f2 6s steps(1) infinite;opacity:0">                 <tspan fill="#f85149">74C</tspan>   <tspan fill="#d29922">674W</tspan>    <tspan fill="#58a6ff">70GiB / 80GiB</tspan>       86%</text>
+<rect x="640" y="152" width="170" height="12" rx="2" fill="#161b22"/>
+<rect class="bar" x="640" y="152" width="170" height="12" rx="2" fill="#3fb950" style="transform:scaleX(0.89);animation:u3 6s ease-in-out infinite"/>
+<text x="22" y="182" fill="#8b949e" font-size="13" xml:space="preserve">+-----------------------------------------------------------------------------------+</text>
+<text x="22" y="205" fill="#8b949e" font-size="12" xml:space="preserve"> python train.py   <tspan fill="#3fb950">4 / 4 GPUs busy</tspan></text>
+</svg>

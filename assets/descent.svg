@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;}
+.trail{fill:none;stroke:#f85149;stroke-width:1.4;stroke-dasharray:1;stroke-dashoffset:1;animation:dr 6s ease-out infinite}
+@keyframes dr{0%{stroke-dashoffset:1;opacity:1}80%{stroke-dashoffset:0;opacity:1}95%,100%{stroke-dashoffset:0;opacity:0}}
+</style>
+<rect x="0.5" y="0.5" width="839" height="239" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="22" y="28" fill="#8b949e" font-size="12">optimizer.step()  <tspan fill="#f85149">●</tspan> adam on a loss landscape</text>
+<ellipse cx="540" cy="130" rx="30" ry="13" fill="none" stroke="#58a6ff" stroke-opacity="0.88"/>
+<ellipse cx="540" cy="130" rx="60" ry="23" fill="none" stroke="#58a6ff" stroke-opacity="0.83"/>
+<ellipse cx="540" cy="130" rx="90" ry="33" fill="none" stroke="#58a6ff" stroke-opacity="0.78"/>
+<ellipse cx="540" cy="130" rx="120" ry="43" fill="none" stroke="#58a6ff" stroke-opacity="0.73"/>
+<ellipse cx="540" cy="130" rx="150" ry="53" fill="none" stroke="#58a6ff" stroke-opacity="0.68"/>
+<ellipse cx="540" cy="130" rx="180" ry="63" fill="none" stroke="#58a6ff" stroke-opacity="0.63"/>
+<ellipse cx="540" cy="130" rx="210" ry="73" fill="none" stroke="#58a6ff" stroke-opacity="0.58"/>
+<ellipse cx="540" cy="130" rx="240" ry="83" fill="none" stroke="#58a6ff" stroke-opacity="0.53"/>
+<path class="trail" pathLength="1" d="M70.0 50.0 L112.3 73.6 L159.0 91.4 L207.0 100.8 L252.4 102.0 L291.7 97.5 L322.4 91.0 L343.9 86.4 L357.1 86.3 L364.4 91.5 L369.0 100.8 L373.9 111.7 L381.6 121.4 L393.1 127.5 L408.3 129.2 L426.0 126.9 L444.3 122.3 L460.9 117.4 L474.1 114.4 L483.1 114.2 L487.7 117.0 L488.8 121.8 L487.9 127.0 L486.6 131.2 L486.4 133.3 L488.3 133.0 L492.6 130.7 L498.9 127.6 L506.4 124.8 L513.8 123.3 L520.1 123.5 L524.5 125.2 L526.7 127.9 L526.8 130.5 L525.6 132.3 L523.7 132.9 L522.1 132.2 L521.5 130.6 L522.2 128.8 L524.2 127.4 L527.2 126.8 L530.5 127.1 L533.7 128.2 L536.1 129.7 L537.5 131.0 L537.7 131.7 L537.0 131.8 L535.7 131.2 L534.4 130.2 L533.4 129.2 L533.1 128.5 L533.5 128.3 L534.6 128.7 L536.1 129.4 L537.7 130.1 L539.1 130.8 L540.0 131.1 L540.3 131.0 L540.0 130.6 L539.3 130.0 L538.5 129.5 L537.8 129.2 L537.3 129.1 L537.2 129.4 L537.5 129.8 L538.1 130.2 L538.9 130.5 L539.7 130.6 L540.3 130.5 L540.6 130.2"/>
+<circle r="5" fill="#f85149"><animateMotion dur="6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.8;1" calcMode="spline" keySplines="0.2 0.6 0.4 1;0 0 1 1" path="M70.0 50.0 L112.3 73.6 L159.0 91.4 L207.0 100.8 L252.4 102.0 L291.7 97.5 L322.4 91.0 L343.9 86.4 L357.1 86.3 L364.4 91.5 L369.0 100.8 L373.9 111.7 L381.6 121.4 L393.1 127.5 L408.3 129.2 L426.0 126.9 L444.3 122.3 L460.9 117.4 L474.1 114.4 L483.1 114.2 L487.7 117.0 L488.8 121.8 L487.9 127.0 L486.6 131.2 L486.4 133.3 L488.3 133.0 L492.6 130.7 L498.9 127.6 L506.4 124.8 L513.8 123.3 L520.1 123.5 L524.5 125.2 L526.7 127.9 L526.8 130.5 L525.6 132.3 L523.7 132.9 L522.1 132.2 L521.5 130.6 L522.2 128.8 L524.2 127.4 L527.2 126.8 L530.5 127.1 L533.7 128.2 L536.1 129.7 L537.5 131.0 L537.7 131.7 L537.0 131.8 L535.7 131.2 L534.4 130.2 L533.4 129.2 L533.1 128.5 L533.5 128.3 L534.6 128.7 L536.1 129.4 L537.7 130.1 L539.1 130.8 L540.0 131.1 L540.3 131.0 L540.0 130.6 L539.3 130.0 L538.5 129.5 L537.8 129.2 L537.3 129.1 L537.2 129.4 L537.5 129.8 L538.1 130.2 L538.9 130.5 L539.7 130.6 L540.3 130.5 L540.6 130.2"/><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.8;0.95;1"/></circle>
+<text x="540" y="134" fill="#3fb950" font-size="12" text-anchor="middle">×</text>
+<text x="818" y="222" fill="#8b949e" font-size="11" text-anchor="end">global min (probably)</text>
+</svg>
