@@ -1,21 +1,17 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2500&pause=700&color=39FF14&center=true&vCenter=true&width=640&lines=%24+whoami;jaya+surya+kommireddy;ml%2Fai+engineer+%C2%B7+security+researcher;canberra%2C+australia" alt="whoami" />
+
+<img src="./assets/forward.svg" width="100%" alt="forward pass" />
+
+<img src="./assets/training.svg" width="100%" alt="training loop" />
+
+<img src="./assets/loss.svg" width="49%" alt="loss curve" /> <img src="./assets/attention.svg" width="49%" alt="attention map" />
+
+<img src="./assets/nvidia-smi.svg" width="100%" alt="nvidia-smi" />
+
+<img src="./assets/tokens.svg" width="100%" alt="token stream" />
+
+<img src="./assets/descent.svg" width="100%" alt="gradient descent" />
+
+<img src="./assets/footer.svg" width="100%" alt="tensor" />
+
 </div>
-
-```console
-jaya@canberra:~$ whoami
-Jaya Surya Kommireddy — ML/AI engineer · security researcher
-
-jaya@canberra:~$ cat focus.txt
-> training and serving ML models in production
-> LLM agents, inference, RL
-> offensive security and autonomous testing
-
-jaya@canberra:~$ ls ~/stack
-python  rust  pytorch  cuda  linux  docker
-
-jaya@canberra:~$ cat contact.txt
-github.com/jayasuryajsk
-
-jaya@canberra:~$ █
-```
